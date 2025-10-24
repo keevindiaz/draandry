@@ -1,0 +1,91 @@
+/* 📱 Estilos para tablets grandes (1000px–1400px) */
+@media (min-width: 1000px) and (max-width: 1400px) {
+  .nosotros {
+    padding-top: 6rem;
+    scroll-margin-top: 100px;
+    height: auto;
+    flex-direction: row;
+    gap: 3rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+
+  .info-bar {
+    margin-bottom: 3rem;
+  }
+
+  .nosotros h2 {
+    margin-top: 2rem;
+  }
+}
+
+/* 📱 Estilos para tablets medianas (768px–1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .nosotros {
+    flex-direction: column;
+    padding-top: 5rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    gap: 2rem;
+    height: auto;
+    scroll-margin-top: 100px;
+  }
+
+  .nosotros-img img {
+    max-width: 90%;
+    margin: 0 auto;
+  }
+
+  .nosotros-texto {
+    max-width: 90%;
+    text-align: center;
+  }
+
+  .nosotros-texto h2 {
+    font-size: 1.8rem;
+  }
+
+  .nosotros-texto h3 {
+    font-size: 1.2rem;
+  }
+
+  .nosotros-texto p {
+    font-size: 1rem;
+  }
+
+  .info-bar {
+    margin: 2rem 1rem;
+    font-size: 1.1rem;
+  }
+}
+
+/* 📱 Estilos para celulares (hasta 767px) */
+@media (max-width: 767px) {
+  .nosotros {
+    flex-direction: column;
+    padding-top: 4rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    gap: 1.5rem;
+    scroll-margin-top: 80px;
+  }
+
+  .nosotros-texto h2 {
+    font-size: 1.6rem;
+  }
+
+  .nosotros-texto h3 {
+    font-size: 1.1rem;
+  }
+
+  .nosotros-texto p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .info-bar {
+    font-size: 1rem;
+    padding: 1rem;
+    margin: 1.5rem 1rem;
+  }
+}

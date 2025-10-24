@@ -1,0 +1,152 @@
+/* Footer base */
+.footer {
+  background-color: var(--color-primario);
+  color: var(--color-fondo-claro);
+  padding: 30px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+}
+
+.footer-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.footer h4 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: var(--color-fondo-claro);
+}
+
+.footer p {
+  margin: 8px 0;
+  font-size: 1rem;
+  color: var(--color-texto-suave);
+  text-decoration: none;
+}
+
+/* Íconos con texto (teléfono, etc.) */
+.footer-content p a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+}
+
+.footer-content p a:hover {
+  color: var(--color-acento-frio);
+}
+
+/* Íconos visuales */
+.footer-social {
+  margin: 15px 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.social-icon {
+  display: inline-block;
+  margin: 0 8px;
+  transition: transform 0.3s ease;
+}
+
+/* Íconos como imágenes */
+.social-icon img,
+.icon-inline {
+  width: 32px;
+  height: 32px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Íconos con texto alineado */
+.icon-inline {
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+/* Hover táctil */
+.social-icon:hover img,
+.social-icon:hover .icon-inline {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+/* Copyleft */
+.footer-copy {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  opacity: 0.8;
+  color: var(--color-fondo-alt);
+}
+
+/* Scroll suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Flecha flotante */
+.scroll-up {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  background-color: var(--color-fondo-claro);
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.scroll-up:hover {
+  transform: scale(1.1);
+}
+
+.scroll-up svg {
+  width: 24px;
+  height: 24px;
+  fill: var(--color-primario);
+}
+
+/* Flecha dentro del footer */
+.scroll-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 40px;
+  position: relative;
+}
+
+.scroll-up-footer {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  padding: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  bottom: 20px;
+  right: 0;
+}
+
+.scroll-up-footer:hover {
+  transform: translateY(-4px);
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.scroll-up-footer svg {
+  width: 28px;
+  height: 28px;
+  fill: var(--color-fondo-claro);
+}
